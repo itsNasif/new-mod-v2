@@ -175,7 +175,7 @@ public class Hud {
             for (MobEffectInstance inst : mc.player.getActiveEffects()) {
                 String name = inst.getEffect().getDisplayName().getString();
                 if (inst.getAmplifier() > 0) name += " " + (inst.getAmplifier() + 1);
-                String t = name + " " + MobEffectUtil.formatDuration(inst, 1.0f).getString();
+                String t = name + " " + MobEffectUtil.formatDuration(inst, 1.0f, 1.0f).getString();
                 g.drawString(f, t, sw - 4 - f.width(t), ry, 0xFFFFFF, true);
                 ry += 10;
             }
