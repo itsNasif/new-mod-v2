@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[49,)"
+license="MIT"
+
+[[mods]]
+modId="clientplus"
+version="1.0.0"
+displayName="Client Plus"
+description='''Lunar-style PvP HUD: FPS, CPS, coords, ping, armor, potions, keystrokes, combo, reach display, hitboxes and block outline.'''
+
+[[dependencies.clientplus]]
+modId="forge"
+mandatory=true
+versionRange="[49,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.clientplus]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.4,1.21)"
+ordering="NONE"
+side="CLIENT"
